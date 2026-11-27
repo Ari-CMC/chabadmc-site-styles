@@ -552,7 +552,7 @@
 <div class="cmc-facts">
 <div class="cmc-fact"><span class="cmc-fact-label">When</span> <span class="cmc-fact-value">Sunday, Dec 6</span> <span class="cmc-fact-sub">5:00 PM</span></div>
 
-<div class="cmc-fact"><span class="cmc-fact-label">Where</span> <span class="cmc-fact-value">29 E Main St</span> <span class="cmc-fact-sub">Mendham Borough, across from Audi</span> <a class="cmc-fact-link" href="https://www.google.com/maps/search/?api=1&amp;query=29+E+Main+St%2C+Mendham%2C+NJ" rel="noopener" target="_blank">Get directions</a></div>
+<div class="cmc-fact"><span class="cmc-fact-label">Where</span> <span class="cmc-fact-value">29 E Main St</span> <span class="cmc-fact-sub">Mendham Borough, across from Audi</span> <a class="cmc-fact-link" href="https://www.google.com/maps/search/?api=1&amp;query=29+E+Main+St%2C+Mendham%2C+NJ+07945" rel="noopener" target="_blank">Get directions</a></div>
 
 <div class="cmc-fact"><span class="cmc-fact-label">Cost</span> <span class="cmc-fact-value">Free</span> <span class="cmc-fact-sub">For the whole family</span></div>
 </div>
